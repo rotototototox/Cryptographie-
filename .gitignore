@@ -1,0 +1,18 @@
+# Jamais de clés privées ni de coffres de démonstration dans le dépôt
+*.pem
+*.key
+demo_keystore/
+demo_vault/
+*keystore*/
+*.card.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Système
+.DS_Store
+Thumbs.db
